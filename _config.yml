@@ -25,6 +25,9 @@
 # 6 November 2026: DISCLAIMER.md, the Markdown source of disclaimer.html, and description.txt, an
 # old planning note, are excluded too. No served file links or loads either of them: the gate and
 # the footer link disclaimer.html. Every exclude line of the earlier version stays.
+#
+# 15 December 2026: the third-party notices moved out of LICENSE into NOTICE, so that GitHub
+# detects the MIT licence. NOTICE is excluded like LICENSE, as in SunApp.
 # GitHub Pages builds with its default theme (jekyll-theme-primer) unless this file names
 # none, and that theme adds /assets/css/style.css: a stylesheet no page links, in fonts that
 # are not Inter. theme: null turns the theme off (6 November 2026). Tested with the Pages
@@ -33,6 +36,7 @@ theme: null
 
 exclude:
   - LICENSE
+  - NOTICE
   - README.md
   - DISCLAIMER.md
   - description.txt
